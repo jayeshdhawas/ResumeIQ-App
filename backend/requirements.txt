@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+PyMuPDF
+python-multipart
+langchain-google-genai
+chromadb
+langchain-chroma
+langchain-text-splitters

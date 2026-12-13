@@ -1,0 +1,27 @@
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+
+# Backend
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+
+# ChromaDB
+backend/chroma_data/
+
+# Environment variables
+.env
+*.env
+
+# VS Code
+.vscode/
+.env
+*.env
+venv/
+.venv/
+__pycache__/
+node_modules/
+dist/
+.DS_Store
+
